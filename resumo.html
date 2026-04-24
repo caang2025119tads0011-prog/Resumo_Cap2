@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Resumo Capítulo 2 </title>
+</head>
+
+<body>
+
+    <h1> Resumo Capítulo 2 </h1>
+
+    <p>
+        1.0 introdução<br><br>
+
+        -> Linguagem html define a estrutura das páginas web bem como o significado de componentes individuais das páginas web.
+    </p>
+
+    <p>
+        2.0 Versões<br><br>
+
+        *HTML<br>
+        -> primeira versão publicada em 1992<br>
+        -> não possuia número de versão<br><br>
+
+        *HTML 4.0<br>
+        -> Lançado em 1997<br>
+        ->Uso do css<br><br>
+
+        *XHTML 1.0<br>
+        -> Reformulação do html de acordo com as regras do xml<br>
+        -> Regras mais estritas do que o html 4.0( e.g, atributos podem ser escritos em lowercase e devem sempre ter um valor).<br><br>
+
+        *HTML 5<br>
+        -> Lançado em 2014 e substitui versões anteriores como html e xhtml.<br>
+        -> Escrita com número do lado direito após html<br>
+        -> adicionou funcionalidades bem como novas APIs.<br>
+        -> É mantida pela word wide web consortiun (W3C).
+    </p>
+
+    <p>
+        3.0 Definindo a estrutura<br><br>
+
+        &lt;!DOCTYPE html&gt; # Especifica a versão html<br>
+        &lt;html&gt; # marca o inicio do documento html<br>
+        &lt;head&gt; # Contém informações que não aparecem na página (metadados)<br>
+            &lt;title&gt; My first web page&lt;/title&gt;<br>
+        &lt;/head&gt; # fecha tag head<br><br>
+
+        &lt;body&gt; #Contém informações que aparecem na página<br>
+            &lt;h1&gt;My first web page&lt;/h1&gt; #titulo principal<br>
+            &lt;p&gt;This is a paragraph.&lt;/p&gt; #define parágrafos<br>
+            &lt;h2&gt;This is a subheading&lt;/h2&gt; # subtítulos<br><br>
+
+            &lt;p&gt;<br>
+                Here is another paragraph with text in italics&lt;/i&gt; and<br>
+                &lt;b&gt;bold text&lt;/b&gt;. # negrito<br>
+            &lt;/p&gt;<br><br>
+
+            &lt;h2&gt;This is another subheading&lt;/h2&gt;<br>
+        &lt;/body&gt; # fim do corpo<br>
+        &lt;/html&gt; # fim do documento
+    </p>
+
+    <p>
+        3.1 Parametrizando elementos via atributos<br><br>
+
+        &lt;a href="https://www.rheinwerk-computing.com"&gt;<br>
+           Name               Value Element<br>
+           Link to Homepage<br>
+        &lt;/a&gt; fechando tag
+    </p>
+
+    <p>
+        3.2 Salvar documentos html<br><br>
+
+        Abra o IDE e crie um arquivo de extensão .html. Uma boa prática é salvar o arquivo em m diretório separado. Em seguida abra o navegador e consulte o arquivo html que você salvou anteriormente.<br><br>
+
+        Em seguida pode arrastar o documento para uma janela no navegador ou clique duas vezes para abrir.<br><br>
+
+        No Chrome você pode acessar ferramenta de desenvolvedor seguindo o caminho do menu, clicando em exibir, depois desenvolvedor e depois ferramentas de desenvolvedor.
+    </p>
+
+    <h2> 4.0 Usando os elementos mais importantes </h2>
+
+    <p>
+        Html é fácil tudo o que você precisa esta seguindo essa informação:
+    </p>
+
+    <ol>
+        <li> Quais elementos  estão dispiníveis </li>
+        <li> Quais atributos pode usar para quais elementos </li>
+        <li> Quais elementos são permitidos para usar em lugares de código html </li>
+    </ol>
+
+    <p> Nas próximas sesões será ensinado isso </p>
+
+    <h3> 4.1 Usando títulos parágrafos e outros formatos de texto </h3>
+
+    <p>
+        Tem 6 níveis de título (h1 a h6), tem tamanhos diferentes dependendo do level, sendo h1 maior e h6 menor.
+    </p>
+
+    <ul>
+        <li> &lt;p&gt; para parágrafos </li>
+        <li> &lt;i&gt; e &lt;b&gt;, itálico e negrito </li>
+        <li> &lt;em&gt; e &lt;strong&gt;, usados para o texto destacar e definir </li>
+        <li> &lt;sup&gt; serve para sobreescrever o texto </li>
+        <li> &lt;br/&gt; para quebrar linhas, não pode ter texto </li>
+        <li> &lt;blockquote&gt; para definir longas citações </li>
+        <li> &lt;q&gt; é para citações curtas </li>
+        <li> &lt;cite&gt; é para citações de origem </li>
+        <li> &lt;abbr&gt; para abreviações </li>
+        <li> &lt;dfn&gt; para definição de termos </li>
+    </ul>
+        <h3> 4.2 Criando listas </h3>
+
+    <p>
+        Há tipos, ordened list ( com números), unorderned list ( sem números), nested list( dividido em categorias e definition list ( lista de termos).<br><br>
+
+        --&gt; &lt;ol&gt; --&gt; abre a lista<br>
+        |<br>
+        ordened<br>
+        |<br>
+        --&gt; &lt;li&gt; --&gt; abre e fecha os elementos<br><br>
+
+        --&gt; &lt;ul&gt; --&gt; abre a lista<br>
+        |<br>
+        unordened<br>
+        |<br>
+        --&gt; &lt;li&gt; --&gt; abre e fecha os elementos<br><br>
+
+        --&gt; &lt;dl&gt; --&gt; abre a lista<br>
+        |<br>
+        definition<br>
+        |<br>
+        --&gt; &lt;dd&gt;(elemento) e dt (termo)<br><br>
+
+        --&gt; &lt;ul&gt; --&gt; abre a lista<br>
+        |<br>
+        nested<br>
+        |<br>
+        --&gt; &lt;li&gt;( pode ser usado para criar un tópico) --&gt; abre e fecha os elementos
+    </p>
+
+    <h3> 4.3 Definindo Links </h3>
+
+    <p>
+        Os tipos são, External links ( leva para outros web sites), relative links(leva para outra web page no mesmo web site) e internel link (vai para um local específico dentro de uma web page). Todos são definidos pela tag &lt;a&gt;.<br><br>
+
+        EX:<br><br>
+
+        Eternal --&gt; &lt;a href = "https :// cleancoderocker.com &lt;/a&gt;<br><br>
+
+        Relative --&gt; &lt;a href = "index.html"&gt; homepage &lt;/a&gt;<br><br>
+
+        Internal --&gt; &lt;a href - "#Chapter01"&gt; Chapter1 &lt;/a&gt;
+    </p>
+
+    <h3> 4.4 Incluir imagens </h3>
+
+    <p>
+        O elemento usado é &lt;img&gt;. Para que ele funcione tem que usar o atributo srn para usar URL da imagem, alt pões texto alternativo e title põe o título.<br><br>
+
+        Ex:<br><br>
+
+        &lt;!DOCTYPE html&gt;<br>
+        &lt;html&gt;<br>
+            &lt;head&gt;<br>
+                &lt;title&gt;Profile&lt;/title&gt;<br>
+            &lt;/head&gt;<br>
+            &lt;body&gt;<br>
+                &lt;p&gt;<br>
+                    &lt;img<br>
+                        src="images/profile.jpg"<br>
+                        alt="My profile picture"<br>
+                        title="Philip Ackermann is a web and software developer and author<br>
+                        of several books and articles on JavaScript, Node.js, and Java."<br>
+                    /&gt;<br>
+                &lt;/p&gt;<br>
+            &lt;/body&gt;<br>
+        &lt;/html&gt;<br><br>
+
+        obs:&lt;figure&gt; e &lt;figcaption&gt; adicionam rubricas.
+    </p>
+
+    <h3> 4.5 Estruturando Dados em Tabelas </h3>
+
+    <p>
+        Para introduzir começamos com &lt;Table&gt;, para adicionar novas linhas usa &lt;tr&gt; e introduzir novas células usa &lt;td&gt; e para definir títulos usa &lt;th&gt;. Para grandes tabelas existe &lt;thead&gt;(cabeça), &lt;tbody&gt;(corpo) e &lt;tfoot&gt; (rodapé).<br><br>
+
+        Para esticar linhas se usa colspam(individual) e rouspam para múltiplas linhas
+    </p>
+
+    <h3> 4.6 Definindo Formulários </h3>
+
+    <p>
+        Toda vez que você pesquisa numa barra do google e confirma, você envia um formulário que o web server recebe e envia de volta para você.<br><br>
+
+        Formas de criar formulários em HTML:
+    </p>
+
+    <ul>
+        <li> Text folds: para digitar texto simples </li>
+        <li> Passord folds: para digitar senhas(os caracteres ficam ocultos)</li>
+        <li> Text Areas: para textos maiores (ex: posts). </li>
+        <li> Radio Buttins: escolher apenas uma opção. </li>
+        <li> Check boxes: escolher várias opções. </li>
+        <li> Selection List: escolher um item de uma lista. </li>
+        <li> Files Uploads: enviar arquivos (ex: fotos).</li>
+        <li> Buttons: para enviar o formulário. </li>
+    </ul>
+
+    <p>
+        Elemento &lt;form&gt; define o formulário e &lt;fieldset&gt; cria elementos opicionais. Pode criar texto, senha, Radio Button e Checkbox usando &lt;input&gt;. O atributo type define o tipo do caminho.<br><br>
+
+        Listas suspensas são feitas com &lt;select&gt;, as opções com &lt;option&gt;, e textos maiores com &lt;textarea&gt;. Para adicionar um rótulo (nome do campo), usa-se &lt;label&gt;.<br><br>
+
+        1.Envolvendo o &lt;input&gt;<br>
+        2.Ligado ao campo usando o atributo for, que aponta para o id do campo<br><br>
+
+        O atributo action do &lt;form&gt; define a URL para onde os dados serão enviados. No exemplo, é usada a URL “/services/handle-form”. Nesse endereço, deve existir um serviço no servidor que receba, processe os dados e retorne uma resposta.<br><br>
+
+        O atributo method do &lt;form&gt; define qual método HTTP será usado (GET ou POST).<br><br>
+
+        Os dados são enviados no formato nome = valor.<br><br>
+
+        Para enviar, usa-se &lt;input type="submit"&gt;.
+    </p>
+
+    <h2> 5.0 Resumão do Capítulo 2 (e conteúdo extra) </h2>
+
+    <p>
+        Elementos de bloco e inline:<br><br>
+
+        Elementos de bloco começam em uma nova linha (ex: &lt;h1&gt;, &lt;p&gt;, &lt;ul&gt;).<br>
+        Elementos inline ficam na mesma linha (ex: &lt;a&gt;, &lt;b&gt;, &lt;em&gt;, &lt;img&gt;).<br><br>
+
+        Agrupamentos:<br>
+        &lt;div&gt; agrupa elementos em bloco.<br>
+        &lt;span&gt; agrupa elementos em linha.<br><br>
+
+        Caracteres especiais (escape):<br>
+        Alguns símbolos como &lt; e &gt; não podem ser usados diretamente.<br>
+        Exemplo:<br>
+        &lt; → &amp;lt;<br>
+        &gt; → &amp;gt;<br><br>
+
+        Atributos especiais:<br>
+        id identifica um elemento único.<br>
+        class agrupa elementos em categorias (muito usado com CSS).<br><br>
+
+        Comentários:<br>
+        &lt;!-- Isso é um comentário --&gt;<br><br>
+
+        Multimídia:<br>
+        Além de imagens, você pode usar áudio e vídeo.<br><br>
+
+        Metadados:<br>
+        No &lt;head&gt;, usando &lt;meta&gt;, você define informações sobre a página (importante para SEO).<br><br>
+
+        Elementos estruturais (HTML5):<br>
+        &lt;header&gt;, &lt;footer&gt;, &lt;nav&gt;, &lt;article&gt;, &lt;aside&gt;, &lt;section&gt;.<br><br>
+
+        CSS e JavaScript:<br>
+        CSS é incluído com &lt;link&gt; ou &lt;style&gt;.<br>
+        JavaScript com &lt;script&gt;.
+    </p>
+
+</body>
+</html>
